@@ -1,3 +1,2 @@
 [Status Report](www.bing.com)
-
-Bug Report
+[Bug Report](weather.com)
