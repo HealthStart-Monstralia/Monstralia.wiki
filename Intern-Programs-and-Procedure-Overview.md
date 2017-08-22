@@ -9,8 +9,8 @@ The programs & sites we use:
 **Game repository: Github**
 **Other/Misc communication between team members: HealthStart email**
 
-Task/Project Management
-Smartsheet (smartsheet.com)
+**Task/Project Management**
+**Smartsheet (smartsheet.com)**
 
 For each sprint, the project manager will create a project plan. This will include all the tasks necessary for the sprint, who is assigned to each task, and the estimated start/end dates for each. As tasks are completed, the project manager will fill in the left-most column with percentages to show where tasks and subtasks are at. When tasks are started, the project manager will change the color of the left-most column from white to yellow to indicate it is currently in progress.
 
@@ -18,8 +18,8 @@ The order of milestones within the sprint is placed in the order of importance, 
 
 When you complete a task: Let the project manager know that the task is done and how many hours it took to complete. They will then fill in this information on the smartsheet.
 
-Team chat, asset delivery, and status report uploading
-Producteev (producteev.com)
+**Team chat, asset delivery, and status report uploading**
+**Producteev (producteev.com)**
 
 Producteev is available either through a browser, or an app that you can get on your phone or iPad. With the phone app, you will get a notification on your phone just the same way. You will also receive an email when something happens on a task that you are following
 
@@ -36,22 +36,23 @@ For example: Hours Worked 10
     Added milestone achievement for senses game: (2)
     Fixed scrolling issue (4)
 
-Process and Architecture Documents
-Google Drive(Invitation provided when starting)
+**Process and Architecture Documents**
+**Google Drive(Invitation provided when starting)**
+
 In our Google drive folder, you will find an architecture folder and process folder.
 Architecture: This will explain how the game has been programmed.
 Process: In this folder, you will have your own folder to use. In this folder you will keep a running document of notes about what you are doing while programming the game. These will help us as we move forward to more quickly see if someone else ran into the same issue before, see how someone programmed a specific piece of the game, etc.
 
-Game Repository
-Github (https://github.com/HealthStart-Monstralia/Monstralia)
-Info about Github needed here
+**Game Repository**
+**Github (https://github.com/HealthStart-Monstralia/Monstralia)**
 
 File Storage
 Filesanywhere (https://backup.filesanywhere.com/login.aspx)
 Filesanywhere is HealthStart’s file storage site. It is where we keep everything created by and for HealthStart. When completing graphics or documents, please upload them to filesanywhere so that we have a reliable copy of it. When starting, you will have an intern folder created for you. To upload a file, click on your intern folder and click the “upload” button in the top right.
 
-Other Communication
-HealthStart email (Provided when starting)
+**Other Communication**
+**HealthStart email (Provided when starting)**
+
 The email assigned to you can be used for any other communication between individuals on the team as well as letting the project manager know when tasks are complete/specifics of completing task.
 
 
