@@ -1,5 +1,5 @@
 ## Architecture
-[Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Game-Documentation)
+[Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Game-Manager)
 
 ## Procedures
 [Intern Programs and Procedures](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Intern-Programs-and-Procedure-Overview)
