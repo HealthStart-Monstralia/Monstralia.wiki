@@ -1,0 +1,1 @@
+Here will be documentation of essential assets in the game.
