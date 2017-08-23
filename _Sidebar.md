@@ -1,2 +1,2 @@
 ## Architecture
-<https://github.com/HealthStart-Monstralia/Monstralia/wiki/Game-Documentation>
+[Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Game-Documentation)
