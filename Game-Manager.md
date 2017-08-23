@@ -1,5 +1,3 @@
-# Game Manager
-
 ## Basic Overview
 - **Class**: GameManager
 - **Derivatives**: Monobehaviour
