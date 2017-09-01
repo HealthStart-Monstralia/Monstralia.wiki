@@ -12,7 +12,7 @@ For each sprint, the project manager will create a project plan. This will inclu
 
 Trello is our go-to for updating statuses on tasks, as well as a way to communicate between team members and ask questions. On Trello, everyone will be assigned tasks, starting in the "Queue" column. When you begin working on a project, you will click and drag the card over to the "In Progress" column. Once your task is complete, you will then drag it to "Ready for Review/Push". This will let the person in charge of version control know that it is ready to be reviewed and pushed into the main branch of the game. Then version control will move the task to "Implemented" when this has been completed.
 
-TEAM CHAT and Important Links: Also in Trello I have set up a team chat that everyone will be subscribed to. This will be a place where we can make announcements, ask questions etc. Anyone subscribed to the card will get a notification of activity in the card such as comments. Also, I have copied our important links to the card underneath it. These will be the general links you will need for Monstralia.
+**TEAM CHAT and Important Links:** Also in Trello I have set up a team chat that everyone will be subscribed to. This will be a place where we can make announcements, ask questions etc. Anyone subscribed to the card will get a notification of activity in the card such as comments. Also, I have copied our important links to the card underneath it. These will be the general links you will need for Monstralia.
 
 **Process and Architecture Documents, Bug List, Bug Reporting Form, and Status Report**
 **Google Drive(Invitation provided when starting)**
