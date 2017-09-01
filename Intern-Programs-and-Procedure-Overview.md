@@ -2,41 +2,26 @@
 
 The programs & sites we use:
 
-**Task/project management: Smartsheet**
-**Team chat, asset delivery and status report uploading: Producteev**
-**Process notes: Google Drive**
+**Project management: Smartsheet**
+**Team chat, asset delivery and task management: Trello**
+**Process notes, status reports, and bug reporting: Google Drive**
 **File storage: Filesanywhere**
 **Game repository: Github**
 **Other/Misc communication between team members: HealthStart email**
 
-**Task/Project Management**
-**Smartsheet (smartsheet.com)**
+**Project Management**
+**smartsheet.com**
 
-For each sprint, the project manager will create a project plan. This will include all the tasks necessary for the sprint, who is assigned to each task, and the estimated start/end dates for each. As tasks are completed, the project manager will fill in the left-most column with percentages to show where tasks and subtasks are at. When tasks are started, the project manager will change the color of the left-most column from white to yellow to indicate it is currently in progress.
+For each sprint, the project manager will create a project plan. This will include all the tasks necessary for the sprint, who is assigned to each task, and the estimated start/end dates for each. As tasks are completed, the project manager will fill in information gathered through status reports to have a full document with information that will help us further know what help we need in the future to build out the game. On the important links page, there is a link to a non-editable project plan. This is just to help you get an overview of the overall progress of the sprint, while Trello will be what we use to document the week-to-week tasks.
 
-The order of milestones within the sprint is placed in the order of importance, from top to bottom. If at any time you complete a task and are unsure what to do, consult the project plan to see which assigned to you is next and let the project manager know you will be starting it either through email or the team chat. Items marked in orange are tasks that need to be updated in some way, with either an end date or hours worked.
+**Team chat and Task Management**
+**www.trello.com**
 
-When you complete a task: Let the project manager know that the task is done and how many hours it took to complete. They will then fill in this information on the smartsheet.
+Trello is our go-to for updating statuses on tasks, as well as a way to communicate between team members and ask questions. On Trello, everyone will be assigned tasks, starting in the "Queue" column. When you begin working on a project, you will click and drag the card over to the "In Progress" column. Once your task is complete, you will then drag it to "Ready for Review/Push". This will let the person in charge of version control know that it is ready to be reviewed and pushed into the main branch of the game. Then version control will move the task to "Implemented" when this has been completed.
 
-**Team chat, asset delivery, and status report uploading**
-**Producteev (producteev.com)**
+TEAM CHAT and Important Links: Also in Trello I have set up a team chat that everyone will be subscribed to. This will be a place where we can make announcements, ask questions etc. Anyone subscribed to the card will get a notification of activity in the card such as comments. Also, I have copied our important links to the card underneath it. These will be the general links you will need for Monstralia.
 
-Producteev is available either through a browser, or an app that you can get on your phone or iPad. With the phone app, you will get a notification on your phone just the same way. You will also receive an email when something happens on a task that you are following
-
-Producteev has 3 main uses:
-
-Team chat: When you start, you will be assigned to a task in producteev that will be for quick communication and coordination between team members. When someone types a message in this task, everyone following it will receive a notification and can respond.
-
-Asset delivery: For quickly giving and getting graphics, you are able to upload to the same task. These assets still need to be saved on filesanywhere for storage explained later, but producteev is used to quickly hand over an asset to whoever needs it.
-
-Status reports: At some point before noon on Thursday of each week, HealthStart requires you to submit a status report. There will also be a task assigned to you specifically where everyone uploads their status reports. The status report should break down how many hours you have worked during the week, and what tasks the hours were allocated to. A template for the status report will be provided when you start.
-
-For example: Hours Worked 10
-    Fixed bug in brainbow (4)
-    Added milestone achievement for senses game: (2)
-    Fixed scrolling issue (4)
-
-**Process and Architecture Documents**
+**Process and Architecture Documents, Bug List, Bug Reporting Form, and Status Report**
 **Google Drive(Invitation provided when starting)**
 
 In our Google drive folder, you will find an architecture folder and process folder.
