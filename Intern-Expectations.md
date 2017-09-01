@@ -1,0 +1,5 @@
+**During your internship, there are a couple key expectations:**
+1. Weekly, you will be required to fill out a status report and submit it to the project manager.
+2. As you work on the game, you will be requested to fill out a process document on Google Drive each week. This is a stream-of-conscious type document and does not have to take more than 10-15min as you work. This is to give future interns a better idea of programming questions in the future.
+3. You will be required to attend our Monstralia meetings each week. This is our only chance to have face-to-face time during the week and is beneficial to seeing the overall progress of the game, as well as a chance to ask questions or collaborate on issues discovered while programming.
+4. You will be required to fill out a status report each week. This will include what you have worked on, estimated time to finish outstanding items, and dates/hours for completing tasks.
