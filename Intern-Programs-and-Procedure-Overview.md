@@ -2,13 +2,6 @@
 
 The programs & sites we use:
 
-**Project management: Smartsheet**
-**Team chat, asset delivery and task management: Trello**
-**Process notes, status reports, and bug reporting: Google Drive**
-**File storage: Filesanywhere**
-**Game repository: Github**
-**Other/Misc communication between team members: HealthStart email**
-
 **Project Management**
 **smartsheet.com**
 
@@ -26,7 +19,14 @@ TEAM CHAT and Important Links: Also in Trello I have set up a team chat that eve
 
 In our Google drive folder, you will find an architecture folder and process folder.
 Architecture: This will explain how the game has been programmed.
+
 Process: In this folder, you will have your own folder to use. In this folder you will keep a running document of notes about what you are doing while programming the game. These will help us as we move forward to more quickly see if someone else ran into the same issue before, see how someone programmed a specific piece of the game, etc.
+
+Bug List: This is a list of all the bugs that have been found as well as information about them (2nd tab). It will also show the status, priority, assignee, etc. This is built from bug reports submitted.
+
+Bug Report: This Google Form is the way to report found bugs. Fill in the information, including what you estimate a fix would be and how long it would take. When it is submitted, the project manager will receive it in a spreadsheet with all other submissions to be added. This form also can be edited by the respondent upon submitting it. For example, if you submit a bug report w/o knowing how to fix it, but a couple days later you figure it out and fix it, the form can be edited (and the submission the project manager sees changed) by going back to it and editing it.
+
+Status Report: This will be your weekly submission to the project manager on what has been completed on that week. This information is vital and should be filled out as completely as possible. At the top is a spot for your name, the date, and if you require any assistance/help/or have questions for anyone on the team. Then it is broken down into 2 sections. The top section is for Monstralia specific tasks. This information will need to be filled out in as much detail as possible. The second section is if you worked on anything for HealthStart that is not related to Monstralia that week (outreach events, etc.).
 
 **Game Repository**
 **Github (https://github.com/HealthStart-Monstralia/Monstralia)**
