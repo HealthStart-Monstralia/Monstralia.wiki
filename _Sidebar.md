@@ -1,6 +1,6 @@
 ![](https://github.com/HealthStart-Monstralia/Monstralia/blob/BL2017Colby/Monstralia.png)
 ## Architecture
-[Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Game-Manager)
+* [Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Game-Manager)
 
 ## Procedures
 * [Intern Programs and Procedures](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Intern-Programs-and-Procedure-Overview)
