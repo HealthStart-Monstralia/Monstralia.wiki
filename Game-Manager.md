@@ -9,9 +9,10 @@
 1. Set and retrieve current level for a minigame
 2. Set and retrieve current stars for a minigame
 3. Set and retrieve tutorial status for a minigame
-4. Set and retrieve chosen monster.
-5. Displays the signup intro when the player first launches the game
-6. Create a countdown
+4. Unlock a sticker for the current minigame
+5. Set and retrieve chosen monster.
+6. Displays the signup intro when the player first launches the game
+7. Create a countdown
     - Would like to let this function avoid giving the programmer the responsibility of timing the countdown themselves somehow.
 
 ## Variables
