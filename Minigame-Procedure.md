@@ -12,13 +12,13 @@
 
 ## Process
 1. Create a scene in the _Scenes folder.
-2. Inside that scene create a GameObject with a manager script.
-3. In the manager script, inherit from AbstractGameManager and implement abstract functions from it.
-4. Ensure the manager script is a singleton.
-5. Create your assigned game.
-6. Call Game Manager functions to give the player stars, a sticker, and new levels.
-7. In _Scripts>Data>Minigames_, create a Minigame Asset by right-clicking _Create>Data>Minigame Data_ and assign the variables if applicable.
-8. Add a back button using the prefab.
+2. Add a back button using the prefab.
+3. Inside that scene create a GameObject with a manager script.
+4. In the manager script, inherit from AbstractGameManager and implement abstract functions from it.
+5. Ensure the manager script is a singleton.
+6. Create your assigned game.
+7. Call Game Manager functions to give the player stars, a sticker, and new levels.
+8. In _Scripts>Data>Minigames_, create a Minigame Asset by right-clicking _Create>Data>Minigame Data_ and assign the variables if applicable.
 
 ## Important Notes
 1. If a review is pending, review manager will intercept the game in the beginning and pause it until the review is finished. Please check that your game manager does not run the game during the Awake() call. You can setup the game elements, but please run it during the PregameSetup() function.
