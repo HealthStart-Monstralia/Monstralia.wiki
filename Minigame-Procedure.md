@@ -4,7 +4,21 @@
 ### To create a minigame that conforms to the game's standards you need:
 1. Manager
 2. Sticker
-3. AssetData
+3. Creation of Minigame Asset
 4. Back Button
 5. Usage of GameManager
 6. Usage of SoundManager
+7. A tutorial in the beginning of the game, teaching the player how to play
+
+## Process
+1. Create a scene in the _Scenes folder.
+2. Inside that scene create a GameObject with a manager script.
+3. In the manager script, inherit from AbstractGameManager and implement abstract functions from it.
+4. Ensure the manager script is a singleton.
+5. Create your assigned game.
+6. Call Game Manager functions to give the player stars, a sticker, and new levels.
+7. In _Scripts>Data>Minigames_, create a Minigame Asset by right-clicking _Create>Data>Minigame Data_ and assign the variables if applicable.
+8. Add a back button using the prefab.
+
+## Important Notes
+1. If a review is pending, review manager will intercept the game in the beginning and pause it until the review is finished. Please check that your game manager does not run the game during the Awake() call. You can setup the game elements, but please run it during the PregameSetup() function.
