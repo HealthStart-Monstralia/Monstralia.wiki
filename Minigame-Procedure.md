@@ -21,4 +21,4 @@
 8. In _Scripts>Data>Minigames_, create a Minigame Asset by right-clicking _Create>Data>Minigame Data_ and assign the variables if applicable.
 
 ## Important Notes
-1. If a review is pending, review manager will intercept the game in the beginning and pause it until the review is finished. Please check that your game manager does not run the game during the Awake() call. You can setup the game elements, but please run it during the PregameSetup() function.
+1. If a review is pending, review manager will intercept the game in the beginning and pause it until the review is finished. Please check that your game manager does not run the game during the Awake() call. You can setup the game elements, but please run the game during the PregameSetup() function.
