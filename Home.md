@@ -1,6 +1,6 @@
 Welcome to the Monstralia wiki!
 
-Important Links:
+## Important Links:
 
 Status Report: [Link]
 
