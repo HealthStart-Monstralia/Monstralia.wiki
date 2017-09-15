@@ -3,7 +3,6 @@
 The programs & sites we use:
 
 **Project Management**
-**smartsheet.com**
 
 For each sprint, the project manager will create a project plan. This will include all the tasks necessary for the sprint, who is assigned to each task, and the estimated start/end dates for each. As tasks are completed, the project manager will fill in information gathered through status reports to have a full document with information that will help us further know what help we need in the future to build out the game. On the important links page, there is a link to a non-editable project plan. This is just to help you get an overview of the overall progress of the sprint, while Trello will be what we use to document the week-to-week tasks.
 
