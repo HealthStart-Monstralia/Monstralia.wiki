@@ -4,16 +4,14 @@ Welcome to the Monstralia wiki!
 
 Status Report: [Link]
 
-Bug Report: https://drive.google.com/open?id=1qV5tiFLTvMzj2d43ZMar9srBXr_hf8runuNQd77NoBY
+Status Report: https://drive.google.com/open?id=1Y8_TVfcJEhDcvMnbWA34pKnBMJA9mcQQfodkZKhdtT0
 
-Bug List:
+Bug Report: https://docs.google.com/forms/d/e/1FAIpQLSd2mEJfR0awdNb8voxAKEnzYpwK5_G6Uz3QXwZ4T6yGMiNEAw/viewform?usp=sf_link
 
-Task Management: https://trello.com/b/8Vom0XBV
+Bug List: https://drive.google.com/open?id=1gMTbyzx7_nt_xNnj9AOno8Wzz5n9gdKBNkD3jVxV13Q
 
-Project Plan: http://publish.smartsheet.com/ee837cb0db694753a321c66701216ee3
+Project Plan: https://docs.google.com/spreadsheets/d/1ac-yqE3JvJrGxZwOxD0ts553Q5zt4pYn5hT0Jc2w69w/edit?usp=sharing
 
 Google Drive: https://drive.google.com/open?id=0B5jC9Gxxg1u4Z3R0elpTNVdFZXc
 
 Process & Architecture Folders: https://drive.google.com/open?id=0B1kW5Xc-ybDpMUd3bTBmOE9aQm8
-
-[Monstralia Web Build (for playtesting)](https://colbyktang.itch.io/monstralia-web-build?secret=3Ekcv1GIOO0TYvI1Hoa2Oy4KVu4) 
