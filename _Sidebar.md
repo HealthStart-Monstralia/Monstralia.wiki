@@ -1,4 +1,4 @@
-![](https://github.com/HealthStart-Monstralia/Monstralia/blob/BL2017Colby/Monstralia.png)
+![](https://github.com/HealthStart-Monstralia/Monstralia/blob/master/Monstralia.png)
 ## Architecture
 * [Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Game-Manager)
 * [Sound Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Sound-Manager)
