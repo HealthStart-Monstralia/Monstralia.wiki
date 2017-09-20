@@ -15,3 +15,5 @@ Project Plan: https://docs.google.com/spreadsheets/d/1ac-yqE3JvJrGxZwOxD0ts553Q5
 Google Drive: https://drive.google.com/open?id=0B5jC9Gxxg1u4Z3R0elpTNVdFZXc
 
 Process & Architecture Folders: https://drive.google.com/open?id=0B1kW5Xc-ybDpMUd3bTBmOE9aQm8
+
+Monstralia Design Doc: https://personal.filesanywhere.com/fs/v.aspx?v=8d70648e5d6376b8a6af
