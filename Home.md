@@ -2,7 +2,7 @@ Welcome to the Monstralia wiki!
 
 ## Important Links:
 
-Status Report: [Link]
+Status Report: https://drive.google.com/open?id=1Y8_TVfcJEhDcvMnbWA34pKnBMJA9mcQQfodkZKhdtT0
 
 Status Report: https://drive.google.com/open?id=1Y8_TVfcJEhDcvMnbWA34pKnBMJA9mcQQfodkZKhdtT0
 
