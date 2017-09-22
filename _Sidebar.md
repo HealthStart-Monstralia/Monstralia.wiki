@@ -11,6 +11,7 @@
 ## Architecture
 * [Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Game-Manager)
 * [Sound Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Sound-Manager)
+* [Review Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Review-Manager)
 
 ### Minigame Managers
 * [Brainbow Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Brainbow-Game-Manager)
