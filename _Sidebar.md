@@ -1,8 +1,5 @@
 ![](https://github.com/HealthStart-Monstralia/Monstralia/blob/master/Monstralia.png)
 * [Home](https://github.com/HealthStart-Monstralia/Monstralia/wiki)
-## Architecture
-* [Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Game-Manager)
-* [Sound Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Sound-Manager)
 
 ## Procedures
 * [Intern Expectations](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Intern-Expectations)
@@ -10,3 +7,15 @@
 * [Links](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Links)
 * [Minigame Procedure](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Minigame-Procedure)
 * [Review Game Procedure](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Review-Game-Procedure)
+
+## Architecture
+* [Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Game-Manager)
+* [Sound Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Sound-Manager)
+
+### Minigame Managers
+* [Brainbow Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Brainbow-Game-Manager)
+* [Brain Maze Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Brain-Maze-Game-Manager)
+* [Emotions Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Emotions-Game-Manager)
+* [Memory Match Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Memory-Match-Game-Manager)
+* [Senses Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Senses-Game-Manager)
+
