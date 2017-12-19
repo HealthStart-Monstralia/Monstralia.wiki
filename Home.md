@@ -4,8 +4,6 @@ Welcome to the Monstralia wiki!
 
 Status Report: https://drive.google.com/open?id=1Y8_TVfcJEhDcvMnbWA34pKnBMJA9mcQQfodkZKhdtT0
 
-Status Report: https://drive.google.com/open?id=1Y8_TVfcJEhDcvMnbWA34pKnBMJA9mcQQfodkZKhdtT0
-
 Bug Report: https://docs.google.com/forms/d/e/1FAIpQLSd2mEJfR0awdNb8voxAKEnzYpwK5_G6Uz3QXwZ4T6yGMiNEAw/viewform?usp=sf_link
 
 Bug List: https://drive.google.com/open?id=1gMTbyzx7_nt_xNnj9AOno8Wzz5n9gdKBNkD3jVxV13Q
