@@ -1,9 +1,9 @@
 **Work in progress**
 
-## Requirements
-### To create a minigame that conforms to the game's standards you need:
-1. Manager
-2. Sticker
+## Components
+### A minigame is composed of the following:
+1. A specific manager that handles the game's process
+2. Stickers
 3. Creation of Minigame Asset
 4. Back Button
 5. Usage of GameManager
