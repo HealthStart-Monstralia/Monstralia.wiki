@@ -1,5 +1,3 @@
-**Work in progress**
-
 ## Components
 ### A minigame is composed of the following:
 1. A specific manager script that handles the game's flow and process
@@ -54,3 +52,5 @@ public static BrainbowGameManager GetInstance() {
 
 ## Notes
 1. Brainbow Game Manager is the most recent well documented example of a manager. Please refer to it when making a manager script.
+
+_Written by Colby Tang_
