@@ -3,7 +3,7 @@
 1. A specific manager script that handles the game's flow and process
 2. A UI Canvas
 3. Stickers
-4. Creation of Minigame Asset Data
+4. Minigame Asset Data
 5. Back Button
 6. Usage of GameManager (for levelup and countdown calling)
 7. Usage of SoundManager (for queueing voice overs and playing sound effects)
@@ -49,7 +49,7 @@ public static BrainbowGameManager GetInstance() {
 
 7. Develop the game with your manager script handling the game flow.
 8. Call Game Manager functions to level up, give a sticker, and unlock new levels. Use other managers as a reference.
-9. In _Scripts>Data>Minigames_, create a Minigame Asset by right-clicking _Create>Data>Minigame Data_ and assign the variables if applicable.
+9. In _Scripts>Data>Minigames_, create a Minigame Asset by right-clicking _Create>Data>Minigame Data_ and assign the variables if applicable. Inside Game Manager, assign the minigame data to Minigame Asset Data.
 10. When creating any scripts specific to the minigame, please prefix it with the name. For example, Brainbow scripts are prefixed with Brainbow.
 
 ## Notes
