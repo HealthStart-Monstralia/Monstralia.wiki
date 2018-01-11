@@ -2,13 +2,13 @@
 
 ## Components
 ### A minigame is composed of the following:
-1. A specific manager that handles the game's process
+1. A specific manager script that handles the game's flow and process
 2. A UI Canvas
 3. Stickers
 4. Creation of Minigame Asset Data
 5. Back Button
-6. Usage of GameManager
-7. Usage of SoundManager
+6. Usage of GameManager (for levelup and countdown calling)
+7. Usage of SoundManager (for queueing voice overs and playing sound effects)
 8. A tutorial in the beginning of the game, teaching the player how to play
 
 ## Process
@@ -22,13 +22,25 @@
   * **Canvas Scaler:** Screen Match Mode: Match Width or Height
   * **Cancas Scaler:** Match: 1
 
-3. Add a back button using the prefab.
+3. Add a back button using the prefab under the Canvas you created.
 4. Inside that scene create a GameObject with a manager script.
 5. In the manager script, inherit from AbstractGameManager and implement abstract functions from it.
-6. Ensure the manager script is a singleton.
-7. Create your assigned game.
-8. Call Game Manager functions to give the player stars, a sticker, and new levels.
+6. Ensure the manager script is a singleton by inserting the following code in the Awake function:
+
+```
+void Awake () {
+    // Singleton
+    if (instance == null) {
+        instance = this;
+    } else if (instance != this) {
+        Destroy (gameObject);
+    }
+}
+```
+
+7. Create your assigned game with your manager script handling the game flow.
+8. Call Game Manager functions to give the player stars, a sticker, and new levels. Use other managers as a reference.
 9. In _Scripts>Data>Minigames_, create a Minigame Asset by right-clicking _Create>Data>Minigame Data_ and assign the variables if applicable.
 
-## Important Notes
-1. If a review is pending, review manager will intercept the game in the beginning and pause it until the review is finished. Please check that your game manager does not run the game during the Awake() call. You can setup the game elements, but please run the game during the PregameSetup() function.
+## Notes
+1. Brainbow Game Manager is probably the best example of a manager. Please refer to it when making a manager script.
