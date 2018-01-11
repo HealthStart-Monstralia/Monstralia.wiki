@@ -8,6 +8,7 @@
 6. Usage of GameManager (for levelup and countdown calling)
 7. Usage of SoundManager (for queueing voice overs and playing sound effects)
 8. A tutorial in the beginning of the game, teaching the player how to play
+9. A review version of the game
 
 ## Process
 1. Create a scene in the _Scenes folder and under the appropriate part of the island (e.g. Brainbow belongs in BrainstormLagoon). Make sure the name of the Scene matches exactly what is defined under the DataType script.
