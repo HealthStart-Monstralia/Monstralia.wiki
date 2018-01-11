@@ -50,6 +50,7 @@ public static BrainbowGameManager GetInstance() {
 7. Develop the game with your manager script handling the game flow.
 8. Call Game Manager functions to level up, give a sticker, and unlock new levels. Use other managers as a reference.
 9. In _Scripts>Data>Minigames_, create a Minigame Asset by right-clicking _Create>Data>Minigame Data_ and assign the variables if applicable.
+10. When creating any scripts specific to the minigame, please prefix it with the name. For example, Brainbow scripts are prefixed with Brainbow.
 
 ## Notes
 1. Brainbow Game Manager is the most recent well documented example of a manager. Please refer to it when making a manager script.
