@@ -37,10 +37,20 @@ void Awake () {
     }
 }
 ```
+Afterwards create the instance variable that follows the same class as your manager.
+```
+private static BrainbowGameManager instance;
+```
+Create a static function that returns the instance of the class.
+```
+public static BrainbowGameManager GetInstance() {
+	return instance;
+}
+```
 
-7. Create your assigned game with your manager script handling the game flow.
-8. Call Game Manager functions to give the player stars, a sticker, and new levels. Use other managers as a reference.
+7. Develop the game with your manager script handling the game flow.
+8. Call Game Manager functions to level up, give a sticker, and unlock new levels. Use other managers as a reference.
 9. In _Scripts>Data>Minigames_, create a Minigame Asset by right-clicking _Create>Data>Minigame Data_ and assign the variables if applicable.
 
 ## Notes
-1. Brainbow Game Manager is probably the best example of a manager. Please refer to it when making a manager script.
+1. Brainbow Game Manager is the most recent well documented example of a manager. Please refer to it when making a manager script.
