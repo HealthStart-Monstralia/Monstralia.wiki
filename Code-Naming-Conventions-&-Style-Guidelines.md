@@ -29,6 +29,7 @@ _**Camel case**_: Also known as lower camel case. First letter is not capitalize
 * Descriptive names
 * No underscores unless prefixed
 * Functions used exclusively for returning a value should be prefixed with Get (e.g. GetMoney() )
+* Avoid alphanumeric characters
 
 ### Classes
 * PascalCase
@@ -42,16 +43,33 @@ _**Camel case**_: Also known as lower camel case. First letter is not capitalize
 * Avoid uncommon acronyms and abbreviations if possible
 * Avoid alphanumeric characters
 
-### Comments
-* // or /\* is accepted
-* Whenever possible, place comments above code.
-
 # Style Guidelines
 These are guidelines, meaning while they're nice to follow for the sake of consistency, **it's not required.**
 
+### General guidelines
+* Add Spacing with the assignment operator
+```Csharp
+public float dampTime = 0.1f;
+```
+* Avoid [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
+> ~~strMonsterName~~ monsterName
+
+> ~~intCount~~ count
+
+### Comments
+* // or /\* is accepted
+* Whenever possible, place comments above code.
+```Csharp
+/**
+* \brief Tell the timer to start counting down
+*/
+public void StartTimer () {
+    timing = true;
+}
+```
+
 ### Functions
 * Opening curly brace on same line as function
-* Insert space between function name and parameters
 * One-line statements are acceptable
 ```Csharp
 SpawnMonster (DataType.MonsterType monsterType) {
