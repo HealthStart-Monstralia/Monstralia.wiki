@@ -1,5 +1,3 @@
-# C# Naming Conventions & Style Guidelines for Monstralia
-
 To maintain consistency and good readability, please follow these naming conventions and guidelines to avoid aggravating future programmers. Microsoft Visual Studio follows many of these so it is recommended that you use it. 
 
 **Disclaimer:** Please note that older code in Monstralia might not follow the listed conventions.
