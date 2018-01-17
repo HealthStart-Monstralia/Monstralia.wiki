@@ -1,4 +1,4 @@
-## Basic Overview
+# Basic Overview
 - **Class**: GameManager
 - **Derivatives**: Monobehaviour
 - **Singleton, DontDestroyOnLoad**
@@ -13,13 +13,14 @@
 5. Set and retrieve chosen monster.
 6. Displays the signup intro when the player first launches the game
 7. Create a countdown
-    - Would like to let this function avoid giving the programmer the responsibility of timing the countdown themselves somehow.
 
-## Variables
+## Data
 1. Levels for each game
 2. Stars for each game
 3. Stickers player has earned
 4. Stickers player has placed in the book
 5. Type of monster chosen by player
-6. Allowing user input
-    - This feature is experimental and may or may not be fully implemented
+6. Keeps track of number of games played
+
+# Notes
+- When referencing Game Manager through GetInstance(), try to not put this in a class's Awake function as GameManager.GetInstance() may be null until it completes its awake function.
