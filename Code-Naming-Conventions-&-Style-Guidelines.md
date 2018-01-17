@@ -47,7 +47,7 @@ _**Camel case**_: Also known as lower camel case. First letter is not capitalize
 * Whenever possible, place comments above code.
 
 # Style Guidelines
-These are guidelines, meaning while they're nice to follow for the sake of consistency, it's not required.
+These are guidelines, meaning while they're nice to follow for the sake of consistency, **it's not required.**
 
 ### Functions
 * Opening curly brace on same line as function
