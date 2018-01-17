@@ -6,6 +6,9 @@ A review game will test the player's prior knowledge for certain games. It conta
     * To give an easier indication that the player is playing a review game and not another game.
 3. Slightly smaller scale
 
+## Components
+WIP
+
 ## Process
 1. Create an empty GameObject
 2. Create a Canvas inside
