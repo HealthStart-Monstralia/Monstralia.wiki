@@ -1,4 +1,6 @@
-To maintain consistency and good readability, please follow these naming conventions and guidelines to avoid aggravating future programmers. Microsoft Visual Studio follows many of these so it is recommended that you use it. 
+To maintain consistency and good readability, please follow these naming conventions. Microsoft Visual Studio follows many of these so it is recommended that you use it. 
+
+There are guidelines listed after the naming conventions. You do not need to follow them, but it would make your code consistent with the rest of the game.
 
 **Disclaimer:** Please note that older code in Monstralia might not follow the listed conventions.
 
@@ -9,19 +11,21 @@ _**Pascal case**_: Also known as upper camel case. Capitalize first letter of ea
 _**Camel case**_: Also known as lower camel case. First letter is not capitalized, afterwards capitalize first letter of each word. 
 * _Example: lowerCamelCase_
 
+_**Avoid**_: To make things clear, avoid in this context means "avoid unless it makes more sense to not do so". It does NOT mean you cannot use it.
+
 # Naming Conventions
 
 ### Variables
 * camelCase
 * Descriptive names
 * No underscores unless prefixed (E.g. _myPrivateVariable)
-* Avoid uncommon acronyms and abbreviations if possible
-* Avoid alphanumeric characters (E.g. ~~level1~~ levelOne)
+* Avoid uncommon acronyms and abbreviations
+* Avoid alphanumeric characters
 
 ### Boolean variables
 * Same as variables
-* Prefix with question words (e.g. isPlaying, isNot, hasBall)
-* Please avoid double negatives if possible (e.g. !isNotLosing)
+* Prefix with yes/no question words (e.g. isPlaying, canSpawn, hasBall)
+* Please avoid double negatives (e.g. !isNotLosing)
 * Avoid contractions (e.g. isntCorrect)
 
 ### Functions
@@ -39,6 +43,7 @@ _**Camel case**_: Also known as lower camel case. First letter is not capitalize
 
 ### Constants
 * UPPER_CASE (All letters capitalized with spaces as underscores)
+* Descriptive name
 * Defined in the _Constants _class
 * Avoid uncommon acronyms and abbreviations if possible
 * Avoid alphanumeric characters
