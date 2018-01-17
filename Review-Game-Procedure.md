@@ -1,4 +1,4 @@
-# Review System still a work in progress as of 9/15/17, expect major changes
+# Review System still a work in progress as of 1/17/18, expect major changes
 ## Functionality
 A review game will test the player's prior knowledge for certain games. It contains general features such as:
 1. Back button
