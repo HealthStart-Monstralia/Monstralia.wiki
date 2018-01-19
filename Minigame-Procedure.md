@@ -23,10 +23,10 @@
 
 3. Add a back button using the prefab under the Canvas you created.
 4. Inside that scene create a GameObject with a manager script.
-5. In the manager script, inherit from AbstractGameManager and implement abstract functions from it.
+5. In the manager script, inherit from AbstractGameManager<T> and implement any abstract functions from it.
 ```Csharp
 // Example class
-public class BrainbowGameManager : AbstractGameManager {
+public class BrainbowGameManager : AbstractGameManager<BrainbowGameManager> {
     // Some code here
 
     public override void PregameSetup () {
@@ -36,31 +36,17 @@ public class BrainbowGameManager : AbstractGameManager {
     // Code here
 }
 ```
-6. Ensure the manager script is a singleton by inserting the following code in the Awake function:
+6. If you're going to use the Awake function make sure to put the 'new' keyword beside it and use base.Awake(); as this is crucial for maintaining the singleton property.
 ```Csharp
-void Awake () {
-    // Singleton
-    if (instance == null) {
-        instance = this;
-    } else if (instance != this) {
-        Destroy (gameObject);
-    }
-}
-```
-Afterwards create the instance variable that follows the same class as your manager.
-```Csharp
-private static BrainbowGameManager instance;
-```
-Create a static function that returns the instance of the class.
-```Csharp
-public static BrainbowGameManager GetInstance() {
-	return instance;
+new void Awake() {
+  base.Awake();
+  // Code here
 }
 ```
 
 7. Develop the game with your manager script handling the game flow.
 8. Call Game Manager functions to level up, give a sticker, and unlock new levels. Use other managers as a reference.
-9. In _Scripts>Data>Minigames_, create a Minigame Asset by right-clicking _Create>Data>Minigame Data_ and assign the variables if applicable. Inside Game Manager, assign the minigame data to Minigame Asset Data.
+9. In _Scripts>Data>Minigames_, create a Minigame Asset by right-clicking _Create>Data>Minigame Data_ and assign the variables if applicable. Game Manager will load all assets inside the minigames folder automatically.
 10. When creating any scripts specific to the minigame, please prefix it with the name. For example, Brainbow scripts are prefixed with Brainbow.
 
 ## Useful functions to use
@@ -78,7 +64,7 @@ public IEnumerator DisplayCountdown () {
 ```Csharp
     void UpdateScoreGauge () {
         if (scoreGauge.gameObject.activeSelf)
-            scoreGauge.SetProgressTransition ((float)score / scoreGoal);
+            scoreGauge.SetProgressTransition ((float)currentScore / scoreGoal);
     }
 ```
 
@@ -115,6 +101,7 @@ clip is an AudioClip variable.
 SoundManager.GetInstance().PlayVoiceOverClip(clip);     // Play voiceover.
 SoundManager.GetInstance().AddToVOQueue(clip);          // Add voiceover to queue and play it, SoundManager will play next VO once current VO is done.
 SoundManager.GetInstance().ChangeBackgroundMusic(clip); // Change background music
+SoundManager.GetInstance().ChangeAmbientSound(clip);    // Change ambient sound
 SoundManager.GetInstance().PlaySFXClip(clip);           // Play the SFX. SoundManager will create an audiosource and play your SFX. Maximum 8 sources can be played all at once.
 ```
 
@@ -125,7 +112,7 @@ public TimerClock timerClock;     // Assign in inspector or use the following co
 ```
 ```Csharp
 private TimerClock timerClock;
-timerClock = TimerClock.GetInstance(); // Use in Start() or PregameSetup()
+timerClock = TimerClock.Instance; // Use in Start() or PregameSetup()
 ```
 Functions you can use that are mostly self-explanatory.
 ```Csharp
