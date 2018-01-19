@@ -8,7 +8,7 @@ Bug Report: https://docs.google.com/forms/d/e/1FAIpQLSd2mEJfR0awdNb8voxAKEnzYpwK
 
 Bug List: https://drive.google.com/open?id=1gMTbyzx7_nt_xNnj9AOno8Wzz5n9gdKBNkD3jVxV13Q
 
-Project Plan: https://docs.google.com/spreadsheets/d/1ac-yqE3JvJrGxZwOxD0ts553Q5zt4pYn5hT0Jc2w69w/edit?usp=sharing
+Project Plan: https://docs.google.com/spreadsheets/d/1CXF8Iw0ACtqFnHVQ_ALKKJr7jXAwzlTQIvYyywVZc0k/edit?usp=sharing
 
 Google Drive: https://drive.google.com/open?id=0B5jC9Gxxg1u4Z3R0elpTNVdFZXc
 
