@@ -28,4 +28,4 @@
 8. Visited areas of the island
 
 # Notes
-- When referencing Game Manager through GetInstance(), try to not put this in a class's Awake function as GameManager.GetInstance() may be null until it completes its awake function.
+- When referencing Game Manager through GameManager.Instance, try to not put this in a class's Awake function as GameManager.Instance may be null until it completes its awake function.
