@@ -9,6 +9,7 @@
 * [Minigame Procedure](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Minigame-Procedure)
 * [Review Game Procedure](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Review-Game-Procedure)
 * [Coding Naming Conventions & Style](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Code-Naming-Conventions-&-Style-Guidelines)
+* [Version Number and Milestones](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Version-Number-and-Milestones)
 
 ## Architecture
 * [Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Game-Manager)
