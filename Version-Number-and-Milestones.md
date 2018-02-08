@@ -18,7 +18,6 @@ This section dictates what the alphanumerical characters mean in the version num
 ### Milestone 1
 * Initial Android Release
 * Adapt to Android screens
-* 
 ### Milestone 2
 * All five Brainstorm Lagoon games and review games playable again
 * Save system implemented
