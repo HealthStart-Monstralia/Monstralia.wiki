@@ -19,10 +19,10 @@ This section dictates what the alphanumerical characters mean in the version num
 * Initial Android Release
 ### Milestone 1
 * Adapt to Android screens
-* Stickerbook feature complete
 ### Milestone 2
 * All five Brainstorm Lagoon games and review games playable again
 * Save system implemented
+* Stickerbook feature complete
 ### Milestone 3
 * Initial Google Play Store Alpha Release
 * Polished minigame gameplay
