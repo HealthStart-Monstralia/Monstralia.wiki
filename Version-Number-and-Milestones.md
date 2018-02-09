@@ -15,9 +15,11 @@ This section dictates what the alphanumerical characters mean in the version num
 
 # Milestones
 ## Pre-release Milestone Requirements (Subject to change)
-### Milestone 1
+### Milestone 0
 * Initial Android Release
+### Milestone 1
 * Adapt to Android screens
+* Stickerbook feature complete
 ### Milestone 2
 * All five Brainstorm Lagoon games and review games playable again
 * Save system implemented
@@ -33,5 +35,5 @@ This section dictates what the alphanumerical characters mean in the version num
 * Feature locked for Brainstorm Lagoon
 * Solid QA testing
 ## Release Milestone Requirements (Subject to change)
-### Milestone 1
+### Milestone 0
 * Release of Monstralia to the public on Google Play Store
