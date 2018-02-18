@@ -44,7 +44,7 @@ _**Avoid**_: To make things clear, avoid in this context means "avoid unless it 
 ### Constants
 * UPPER_CASE (All letters capitalized with spaces as underscores)
 * Descriptive name
-* Defined in the _Constants _class
+* Defined in the _Constants_ class
 * Avoid uncommon acronyms and abbreviations if possible
 * Avoid alphanumeric characters
 
@@ -60,6 +60,9 @@ public float dampTime = 0.1f;
 > ~~strMonsterName~~ monsterName
 
 > ~~intCount~~ count
+
+_Putting the type at the end is fine_
+> monsterNameText (Text Component)
 
 ### Comments
 * // or /\* is accepted
