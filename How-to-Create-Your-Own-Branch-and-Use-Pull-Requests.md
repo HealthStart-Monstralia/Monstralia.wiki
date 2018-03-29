@@ -15,3 +15,5 @@ _Temporary page_
 5. Create the pull request by clicking on the green button.
 
 You are now done. You can leave the merging to the branch manager, or you can merge it yourself if you're certain the changes are correct.
+
+From now on, use your branch for pushing your own changes and submit a pull request whenever you want to add changes to the main development branch.
