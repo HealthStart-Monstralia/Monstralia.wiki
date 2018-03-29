@@ -10,6 +10,7 @@
 * [Review Game Procedure](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Review-Game-Procedure)
 * [Coding Naming Conventions & Style](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Code-Naming-Conventions-&-Style-Guidelines)
 * [Version Number and Milestones](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Version-Number-and-Milestones)
+* [How to Create Your Own Branch and Use Pull Requests](https://github.com/HealthStart-Monstralia/Monstralia/wiki/How-to-Create-Your-Own-Branch-and-Use-Pull-Requests)
 
 ## Architecture
 * [Game Manager](https://github.com/HealthStart-Monstralia/Monstralia/wiki/Game-Manager)
