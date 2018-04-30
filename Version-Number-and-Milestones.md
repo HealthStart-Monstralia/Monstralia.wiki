@@ -2,8 +2,8 @@
 This section dictates what the alphanumerical characters mean in the version number.
 
 ***
-* **v[_Release_].[_Milestone_][_Build Number_][_Hotfix_]**
-* **Example**: v0.15a
+* **v[_Release_].[_Milestone_].[_Build Number_][_Hotfix_]**
+* **Example**: v0.1.5a
 
 ***
 ### Definitions
@@ -23,11 +23,12 @@ This section dictates what the alphanumerical characters mean in the version num
 * All five Brainstorm Lagoon games and review games playable again
 * Save system implemented
 ### Milestone 3
+* Deployed Login System
+* In-game Milestone System implemented
+
+### Milestone 4
 * Initial Google Play Store Alpha Release
 * Polished minigame gameplay
-* In-game Milestone System implemented
-### Milestone 4
-* Deployed Login System
 * Polished features, animations, and assets
 * Voiceovers complete
 * Stickerbook feature complete
@@ -38,3 +39,8 @@ This section dictates what the alphanumerical characters mean in the version num
 ## Release Milestone Requirements (Subject to change)
 ### Milestone 0
 * Release of Monstralia to the public on Google Play Store
+
+## Old Version Naming Scheme
+***
+* **v[_Release_].[_Milestone_][_Build Number_][_Hotfix_]**
+* **Example**: v0.15a
