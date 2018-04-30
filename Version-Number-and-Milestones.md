@@ -23,15 +23,16 @@ This section dictates what the alphanumerical characters mean in the version num
 * All five Brainstorm Lagoon games and review games playable again
 * Save system implemented
 ### Milestone 3
+* Stickerbook feature complete
 * Deployed Login System
-* In-game Milestone System implemented
 
 ### Milestone 4
 * Initial Google Play Store Alpha Release
 * Polished minigame gameplay
 * Polished features, animations, and assets
 * Voiceovers complete
-* Stickerbook feature complete
+* In-game Milestone System implemented
+
 ### Milestone 5
 * Initial Beta Release
 * Feature locked for Brainstorm Lagoon
