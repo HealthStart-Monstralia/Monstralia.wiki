@@ -51,12 +51,21 @@ new void Awake() {
 
 ## Useful functions to use
 
-### Countdown
+### Calling singleton classes
+To access a reference to a class that inherits from Singleton<> such as Game Manager, you do not need a direct reference. You can access it through its static variable. This includes your Minigame Manager since it inherits from AbstractGameManager<> which inherits from Singleton<>.
+
 ```Csharp
-public IEnumerator DisplayCountdown () {
-        GameManager.GetInstance ().StartCountdown ();
-	yield return new WaitForSeconds (3.5f);
-	// Insert start game function here
+GameManager.Instance.WhatEverFunctionYouWantToCall();
+SoundManager.Instance.SoundFunction();
+```
+
+### Countdown inside your Minigame Manager
+```Csharp
+StartCountdown(FunctionToCall); // This will conduct a countdown from GameManager and then call the function you gave it.
+
+// Example function, this is called at the end of the countdown
+void FunctionToCall () {
+    // Start game
 }
 ```
 
