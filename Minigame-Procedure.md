@@ -133,7 +133,4 @@ timerClock.AddTime();
 timerClock.allowTimeNotification = true;  // A time out notification pops up informing the user.
 ```
 
-## Notes
-1. Brainbow Game Manager is the most recent well documented example of a manager. Please refer to it when making a manager script.
-
 _Written by Colby Tang_
