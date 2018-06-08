@@ -19,8 +19,8 @@
   * **Canvas Scaler:** UI Scale Mode: Scale with Screen Size
   * **Canvas Scaler:** Reference Resolution: X 768 Y 1024
   * **Canvas Scaler:** Screen Match Mode: Match Width or Height
-  * **Cancas Scaler:** Match: 1
-
+  * **Cancas Scaler:** Match: 0
+ 
 3. Add a back button using the prefab under the Canvas you created.
 4. Inside that scene create a GameObject with a manager script.
 5. In the manager script, inherit from AbstractGameManager<T> and implement any abstract functions from it.
